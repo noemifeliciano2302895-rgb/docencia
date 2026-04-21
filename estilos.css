@@ -1,0 +1,10 @@
+.contenido{background:; width:700px; height:1000px;margin:auto}
+.docencia{background:;width:700px ; height:200px}
+.cursos{background:;width:700px ; height:200px;float:left}
+.modalidad{background:;width:350px ; height:600px;float:left}
+.evaluacion{background:;width:350px ; height:600px;float:left}
+.imagen1{background:;width:700px ; height:350px;float:left}
+.imagen2{background:;width:700px ; height:350px;float:left}
+
+h1{color:blue;font-size:30px}
+p{color:black}
